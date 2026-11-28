@@ -1,6 +1,7 @@
 # Welcome to Solid bakery!
 欢迎来到 <mark>*络琪 玩具厂*</mark> !
 
+## 
 - Personal magical works~ ₍^˶ ╸𖥦  ╸˵^₎⟆ \
   存放个人神秘作品的地方 ~
 - by ***Atopia***💜💛 \
@@ -12,18 +13,18 @@
 - My *second* repository ~ \
   我设立的 *第二个* 仓库 ~
 
-<kbd>What is it?</kbd> 
-A python engine dedicated to the <mark>Physical Solidification</mark> of Polytopes, with *FreeCAD* ~ \
+## What is it?
+项目介绍: \
+A python engine dedicated to the <mark>Poset-driven Physical Solidification</mark> of Polytopes, using *FreeCAD* ~ \
 目前服务于 几何体在偏序集 (Poset) 规定下的 <mark>物理实体化</mark>项目（我们以 *FreeCAD* 为建模平台） ~
 
-## Solid Modeling (using Method of Posets)
-<mark>应用偏序集方法 建模几何体</mark>
-
-<kbd>How do I make it?</kbd> 
+## How is it built?
+主要分工: \
 Hand-derived ***math*** · AI-assisted ***code*** \
 **核心数学由作者手推**, AI 主要用于代码框架
 
-### 功能实现与短期计划 (2026.11.28)
+## Milestones & To-do list.
+完成事项与短期计划 (2026.11.28)
 
 请参考开发日志 (待创建)
 
@@ -36,9 +37,10 @@ Hand-derived ***math*** · AI-assisted ***code*** \
 - [ ] 导出 STL 并完成 物理打印·组装·验收
 - [ ] 进一步配合 Polytope-home 仓库的网页建设
 
-致谢: 
+## Special Thanks ~
+致谢: \
 @ 1-PT-AxH-RV-0 (网友 支持!) \
 DeepSeek (AI 辅助)
 
-Being updated… \
+## ***Being updated…***
 项目持续更新中! (◍＞◡＜◍)
