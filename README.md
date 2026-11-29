@@ -1,7 +1,8 @@
 # Welcome to Solid bakery!
 欢迎来到 <mark>*络琪 玩具厂*</mark> !
 
-## 
+## Introduction
+仓库简介:
 - Personal magical works~ ₍^˶ ╸𖥦  ╸˵^₎⟆ \
   存放个人神秘作品的地方 ~
 - by ***Atopia***💜💛 \
@@ -10,8 +11,6 @@
   数学灵感 源于 *2024.12.25* (๑╹ヮ╹๑)
 - This project's inspiration from *Nov 18, 2026* \
   该仓库工程的灵感 源于 *2026.11.18* (◍╹^╹◍)/
-- My *second* repository ~ \
-  我设立的 *第二个* 仓库 ~
 
 ## What is it?
 项目介绍: \
